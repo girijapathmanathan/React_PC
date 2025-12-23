@@ -1,0 +1,18 @@
+ body{
+    background-color: rgb(239, 249, 252);
+ }
+ h1{
+    text-align: center;
+    color: rgb(243, 7, 7);
+ }
+ p{
+    color: rgb(116, 10, 216);
+ }
+ button{
+   font-size: 20px;
+   font-style: italic;
+   padding: 10px;
+   background-color: rgb(175, 248, 224);
+   color: rgb(7, 2, 5);
+   margin-top: 10px;
+ }
